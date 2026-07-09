@@ -1,0 +1,33 @@
+apiVersion: codeengine.cloud.ibm.com/v1beta1
+kind: Application
+metadata:
+  name: ibmi-sample-db-mcp-server
+  labels:
+    app: ibmi-sample-db-mcp
+    version: v1
+spec:
+  imageReference: us.icr.io/YOUR_NAMESPACE/ibmi-sample-db-mcp-server:latest
+  imagePullPolicy: Always
+
+  resources:
+    requests:
+      cpu: "0.25"
+      memory: "512Mi"
+    limits:
+      cpu: "1"
+      memory: "1Gi"
+
+  minScale: 1
+  maxScale: 5
+  concurrency: 100
+  port: 8080
+
+  env:
+    - name: DB_SCHEMA
+      value: "SAMPLE"
+    - name: MAPEPIRE_SECTION
+      value: "mapepire"
+    - name: LOG_LEVEL
+      value: "INFO"
+
+# Made with Bob

@@ -1,0 +1,7 @@
+# MCP Server Dependencies
+fastmcp==2.14.3
+mapepire-python==0.2.0
+python-dotenv>=1.0.0
+
+# Optional: For better performance
+uvloop>=0.19.0; sys_platform != 'win32'

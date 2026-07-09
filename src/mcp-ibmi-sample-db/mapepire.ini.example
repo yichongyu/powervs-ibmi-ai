@@ -1,0 +1,8 @@
+[mapepire]
+host = your-ibmi-host-or-satellite-endpoint
+port = 8070
+user = YOUR_IBM_I_USER
+password = YOUR_IBM_I_PASSWORD
+ignore_tls = false
+verify = true
+database = *LOCAL

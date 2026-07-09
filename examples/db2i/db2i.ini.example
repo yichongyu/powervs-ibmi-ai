@@ -1,0 +1,19 @@
+[db2]
+host = <powervs_private_ip>
+port = 446
+user = <db2i_user>
+password = <db2i_password>
+rdbname=<db2i_name>
+
+[mapepire]
+host = <powervs_private_ip>
+port = 8076
+user = <db2i_user>
+password = <db2i_password>
+
+
+[mapepire-sc]
+host = <satellite_connector_hostname>
+port = <satellite_connector_port>
+user = <db2i_user>
+password = <db2i_password>
