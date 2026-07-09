@@ -68,7 +68,7 @@ The following are specific to this tutorial and not covered in [AI-with-IBMi.md]
   > 1. **IBM Cloud → Satellite Connector agent (jump server):** encrypted by the Satellite Connector TLS tunnel — data is protected over the public internet.
   > 2. **Satellite Connector agent → IBM i (within PowerVS private network):** unencrypted, but entirely within the private PowerVS network which is not exposed to the internet.
   >
-  > For production environments handling sensitive data, consider configuring SSL/TLS on the IBM i host and using port 9471 to encrypt the private network segment as well.
+  > For production environments handling sensitive data, consider configuring SSL/TLS on the IBM i host and using port 9471 to encrypt the private network segment as well. To use secure port 9471 in a production environment, IBM i must be properly configured for SSL/TLS. Refer to instructions on how to configure SSL/TLS for IBM i: [Configure Host Servers TLS Using Navigator i](https://www.ibm.com/support/pages/configure-host-servers-tls-using-navigator-i).
 
 ---
 
