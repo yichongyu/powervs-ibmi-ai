@@ -119,7 +119,7 @@ c. Alternatively, you can open IBM i console and record the system name (A).
 
 Record it:
 ```
-DB2_LOCATION_NAME=<your value>   # e.g. YY260630
+DB2_LOCATION_NAME=<your value>   # e.g. AS400X3X
 ```
 
 ### 3.4 Satellite Connector Endpoint for DB2 Port 8471
